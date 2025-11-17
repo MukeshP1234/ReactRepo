@@ -3,19 +3,19 @@ import "./App.css";
 
 export default function Profile() {
   return (
-    <div className="profile-container">
+    <div className="profile-hero">
       <img
         src="/1RV24CD034.jpg"
         alt="profile"
-        className="profile-image"
+        className="profile-img"
       />
 
-      <h2 className="profile-name">Mukesh P Muthukumar</h2>
+      <h2 className="name">Mukesh P Muthukumar</h2>
       <br />
-      <p className="profile-role">Aspiring Web Developer & Coder</p>
+      <p className="brief">Aspiring Web Developer & Coder</p>
       <br />
       <br />
-      <div className="profile-info">
+      <div className="info">
         <p><strong>Email Address:</strong> mukeshp.muthukumar@gmail.com</p>
         <p><strong>Residence:</strong> Bangalore, India</p>
         <p><strong>College:</strong> RV College of Engineering</p>
